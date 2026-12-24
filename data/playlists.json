@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:23:49.225Z",
+  "updatedAt": "2026-12-24T18:03:05.303Z",
   "playlists": [
     {
       "id": "PLYAGaVIlnsYYwZrQdUFFSb2dCpNWByG55",
@@ -198,6 +198,13 @@
           "thumbnail": "https://i.ytimg.com/vi/8L-cXkXXepI/maxresdefault.jpg",
           "publishedAt": "2026-10-08T06:23:17Z",
           "position": 8
+        },
+        {
+          "videoId": "S3QDAseq4VY",
+          "title": "Aprendizado no Contexto - Formação em iA Avançada - Parte 009",
+          "thumbnail": "https://i.ytimg.com/vi/S3QDAseq4VY/maxresdefault.jpg",
+          "publishedAt": "2026-12-24T09:14:20Z",
+          "position": 9
         }
       ]
     },
